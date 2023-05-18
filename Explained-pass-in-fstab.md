@@ -24,3 +24,9 @@ In this example:
 By setting the `pass` field to `0` for a specific filesystem in the `/etc/fstab` file, you are instructing the system to skip the filesystem during filesystem consistency checks. This can be useful for non-critical filesystems or filesystems that are handled by other mechanisms.
 
 It's important to note that the `pass` field is specific to the `fsck` command and is unrelated to backup operations or filesystem behavior. Its purpose is to establish the order in which filesystem checks are performed during system startup.
+
+Other possible values are:
+
+1: Check the file system first
+2: Check the file system after all file systems with an fsck flag of 1 have been checked
+3: Check the file system after all file systems with an fsck flag of 1 or 2 have been checked
