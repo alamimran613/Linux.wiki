@@ -28,5 +28,7 @@ It's important to note that the `pass` field is specific to the `fsck` command a
 Other possible values are:
 
 1: Check the file system first
+
 2: Check the file system after all file systems with an fsck flag of 1 have been checked
+
 3: Check the file system after all file systems with an fsck flag of 1 or 2 have been checked
